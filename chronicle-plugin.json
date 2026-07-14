@@ -1,0 +1,17 @@
+{
+  "id": "chronicle.chibi",
+  "name": "Chibi Assistant",
+  "description": "Pixel-art workspace companion. Reacts to your writing, and reads a passage back to you on request.",
+  "version": "2.1.0",
+  "entry": "src/index.tsx",
+  "minAppVersion": "0.1.0",
+  "provides": [
+    "companion"
+  ],
+  "wants": [
+    "host:ai"
+  ],
+  "conflicts": [
+    "companion"
+  ]
+}
